@@ -1,0 +1,20 @@
+services:
+  api:
+    build: .
+    ports: ["8002:8002"]
+    environment:
+      DATABASE_URL: postgresql+asyncpg://research_user:research_pass@db:5432/researchdb
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: researchdb
+      POSTGRES_USER: research_user
+      POSTGRES_PASSWORD: research_pass
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U research_user -d researchdb"]
+      interval: 5s
+      timeout: 5s
+      retries: 5

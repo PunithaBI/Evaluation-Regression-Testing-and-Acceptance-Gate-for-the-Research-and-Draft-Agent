@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-08-26T06:14:42.327570+00:00",
+  "case_count": 25,
+  "prompt_versions": [
+    "v1",
+    "v2"
+  ],
+  "comparison": {
+    "v1": {
+      "regressions": [],
+      "improvements": [],
+      "baseline_pass_rate": 0.76,
+      "current_pass_rate": 0.76,
+      "pass_rate_change": 0.0,
+      "regression": false
+    },
+    "v2": {
+      "regressions": [],
+      "improvements": [],
+      "baseline_pass_rate": 0.76,
+      "current_pass_rate": 0.76,
+      "pass_rate_change": 0.0,
+      "regression": false
+    }
+  },
+  "overall_status": "PASS"
+}

@@ -1,0 +1,21 @@
+curl -X POST http://127.0.0.1:8000/research ^
+  -H "Content-Type: application/json" ^
+  -d "{\"question\":\"How do you identify the audience, define the “Big Idea,” and determine what action you want the audience to take?\"}"
+
+curl -X POST http://127.0.0.1:8000/research ^
+  -H "Content-Type: application/json" ^
+  -d "{\"question\":\"How do you choose the most effective visual for a dataset, and what principles should you use to remove clutter and focus the viewer’s attention?\"}"
+
+curl -X POST http://127.0.0.1:8000/research ^
+  -H "Content-Type: application/json" ^
+  -d "{\"question\":\"What was the reported revenue in Q3?\"}"
+
+
+How do you identify the audience, define the “Big Idea,” and determine what action you want the audience to take?
+How do you choose the most effective visual for a dataset, and what principles should you use to remove clutter and focus the viewer’s attention?
+How do you turn a collection of data visualizations into a compelling story that drives action, and how does iteration and feedback improve the final result?
+
+
+(venv) C:\Users\punit\Downloads\Research - Draft agent with LLM\Research - Draft agent with LLM>curl -X POST http://127.0.0.1:8000/research ^
+More? -H "Content-Type: application/json" ^
+More? -d "{\"question\":\"How do you choose the most effective visual for a dataset?\"}"
